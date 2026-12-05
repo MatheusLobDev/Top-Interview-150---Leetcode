@@ -4,6 +4,7 @@ Soluções em C++ organizadas por conteúdo. Clique no título de uma seção pa
 
 ## [Arrays e strings](Array-String/)
 
+- [6. Zigzag Conversion](Array-String/0006-zigzag-conversion/solution.cpp)
 - [12. Integer to Roman](Array-String/0012-integer-to-roman/solution.cpp)
 - [28. Find the Index of the First Occurrence in a String](Array-String/0028-find-the-index-of-the-first-occurrence-in-a-string/solution.cpp)
 - [45. Jump Game II](Array-String/0045-jump-game-ii/solution.cpp)
