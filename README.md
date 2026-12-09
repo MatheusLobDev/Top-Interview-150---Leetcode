@@ -13,6 +13,7 @@ Soluções em C++ organizadas por conteúdo. Clique no título de uma seção pa
 ## [Dois ponteiros](Two-Pointers/)
 
 - [11. Container With Most Water](Two-Pointers/0011-container-with-most-water/solution.cpp)
+- [15. 3Sum](Two-Pointers/0015-3sum/solution.cpp)
 
 ## [Janela deslizante](Sliding-Window/)
 
